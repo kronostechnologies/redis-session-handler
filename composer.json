@@ -11,7 +11,7 @@
   ],
   "require-dev": {
     "vimeo/psalm": "7.29.0",
-    "cyclonedx/cyclonedx-php-composer": "6.2.0",
+    "cyclonedx/cyclonedx-php-composer": "7.0.0",
     "squizlabs/php_codesniffer": "4.0.4",
     "dealerdirect/phpcodesniffer-composer-installer": "1.2.1",
     "kronostechnologies/php-coding-standard": "2.1.0"
